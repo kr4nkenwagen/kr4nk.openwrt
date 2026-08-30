@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "kr4nk.openwrt",
+  "name": "OpenWrt Router",
+  "version": "1.0.0",
+  "author": "kr4nk",
+  "description": "Interacts with the OpenWrt router via the /ubus JSON-RPC API",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "OpenWrt Router",
+    "description": "System, WAN, client, and wireless status and controls for the OpenWrt router",
+    "category": "Status",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
